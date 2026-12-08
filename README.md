@@ -61,12 +61,20 @@ I am passionate about transforming raw data into actionable business insights th
 * Integrated Celery and Redis to automate background tasks, schedule email notifications, and generate periodic performance reports.
 * Implemented caching mechanisms to optimize query times and designed a secure CSV export pipeline for quiz and user score reports.
 
+### 🔹 [Sales Forecasting & Demand Prediction – *(Data Analytics Project)*](https://github.com/22f3002843/Sales-Forecasting-and-Demand-Prediction)
+* Performed trend analysis on historical sales data to identify seasonality patterns and key demand drivers.
+* Built time series forecasting models in Python and excel ETS and Linear forecast to predict future sales and support demand prediction.
+* Evaluated forecast accuracy to generate practical insights for inventory and sales planning.
+
 ---
 
 ## 📜 Certifications
 
 * **[Microsoft Certified: Power BI Data Analyst Associate](https://www.coursera.org/account/accomplishments/specialization/certificate/2EXMW1D93VT1)**  
   Developed proficiency in data preparation, cleaning, modeling, and interactive visualization using Power BI. Designed business dashboards with DAX to transform complex operational data into actionable insights for decision-making.
+
+* **[3-Skill Internship: Data Analytics](https://drive.google.com/file/d/1-uZebSaclCnhp3hd02TGnzZXo8ack4sK/view?usp=sharing)**  
+  Completed a data analytics internship and built four hands-on projects covering the full analytics workflow. Projects 1–3 are in my [End-to-End Data Analytics](https://github.com/22f3002843/end-to-end-data-analytics) repository. Project 4, [Sales Forecasting & Demand Prediction](https://github.com/22f3002843/Sales-Forecasting-and-Demand-Prediction), focused on trend analysis and time series forecasting.
 
 * **[Data Analyst: Job Simulation](https://www.oneroadmap.io/verify/ORA-DA-1M7A9X)**  
   Completed an end-to-end e-commerce analytics simulation, building a data cleaning and auditing pipeline in Python, SQL, and Excel to validate transaction records. Evaluated regional sales momentum and channel unit economics (AOV, MoM growth), synthesizing analytical findings into executive memos for strategic decision-making.
